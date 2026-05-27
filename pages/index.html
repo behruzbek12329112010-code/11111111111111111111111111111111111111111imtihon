@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Imtihon Tayyorgarligi</title>
+<link rel="stylesheet" href="./style.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>⚡ JS Imtihon Tayyorgarligi</h1>
+  <p>// 2 kun ichida JavaScript ustasi bo'l</p>
+</header>
+
+<div class="stats-bar">
+  <div class="stat"><div class="stat-val" id="stat-current">1</div><div class="stat-label">Savol</div></div>
+  <div class="stat"><div class="stat-val" id="stat-total">—</div><div class="stat-label">Jami</div></div>
+  <div class="stat"><div class="stat-val" id="stat-correct">0</div><div class="stat-label">To'g'ri</div></div>
+  <div class="stat"><div class="stat-val" id="stat-score">0%</div><div class="stat-label">Ball</div></div>
+</div>
+
+<div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+
+<div class="category-filter" id="cat-filter"></div>
+
+<div id="quiz-container"></div>
+
+<div id="result-screen">
+  <h2>🎯 Imtihon Tugadi!</h2>
+  <div class="score-display" id="final-score"></div>
+  <p id="result-msg"></p>
+  <div class="controls">
+    <button id="btn-restart-final" onclick="restart()">🔄 Qayta boshlash</button>
+    <button id="btn-shuffle-final" onclick="shuffleAndRestart()">🔀 Aralash savollar</button>
+  </div>
+</div>
+
+<div class="controls">
+  <button id="btn-next" onclick="nextQuestion()">Keyingi →</button>
+  <button id="btn-restart" onclick="restart()">🔄 Restart</button>
+  <button id="btn-shuffle" onclick="shuffleAndRestart()">🔀 Aralash</button>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
